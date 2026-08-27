@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Guidance Chatbot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">✦</div>
+        <div>
+          <p class="eyebrow">Your next chapter</p>
+          <h1>Career Guidance Chatbot</h1>
+        </div>
+      </div>
+      <button class="restart-button" id="restartButton" type="button"><span>↻</span> Start Over</button>
+    </header>
+
+    <div class="layout">
+      <section class="chat-panel">
+        <div class="chat-header">
+          <div class="bot-avatar">CG</div>
+          <div><strong>Career Guide</strong><span><i></i> Online and ready to help</span></div>
+        </div>
+        <div class="chat-window" id="chatWindow" aria-live="polite"></div>
+        <form class="composer" id="chatForm">
+          <input id="messageInput" type="text" placeholder="Ask about a career after the quiz..." autocomplete="off" aria-label="Type your message">
+          <button type="submit" aria-label="Send message">Send <span>→</span></button>
+        </form>
+      </section>
+
+      <aside class="roadmap-panel">
+        <div class="roadmap-heading"><div><p class="eyebrow">Your roadmap</p><h2>Find your fit</h2></div><span class="progress-count" id="progressCount">0 / 5</span></div>
+        <div class="progress-track"><span id="progressBar"></span></div>
+        <div class="steps" id="steps"></div>
+        <div class="side-note"><span>✧</span><p>There is no wrong answer. Your curiosity is already a great starting point.</p></div>
+      </aside>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
